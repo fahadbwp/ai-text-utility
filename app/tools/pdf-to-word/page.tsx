@@ -5,9 +5,8 @@ import { DocumentConverterTool } from "@/components/tools/DocumentConverterTool"
 import { FileText, ArrowRight, ShieldCheck, CheckCircle2, AlertCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "PDF to Word Converter Online Free - 100% Private Browser Tool",
-  description:
-    "Convert PDF to editable Word (.docx) free in your browser. 100% client-side conversion ensures total privacy — your files are never uploaded to any server.",
+  title: "PDF to Word Converter – Free, No Sign-Up, No Upload",
+  description: "Convert PDF to editable Word (.docx) free. No sign-up, no email, no upload: it runs in your browser so your file never leaves your device.",
   keywords: [
     "pdf to word",
     "pdf to docx converter",
@@ -21,9 +20,8 @@ export const metadata: Metadata = {
     canonical: "/tools/pdf-to-word",
   },
   openGraph: {
-    title: "PDF to Word Converter Online Free - 100% Private Browser Tool",
-    description:
-      "Instant, private, in-browser PDF to editable Word document (.docx) conversion without uploading files to remote servers.",
+    title: "PDF to Word Converter – Free, No Sign-Up, No Upload",
+    description: "Convert PDF to editable Word (.docx) free. No sign-up, no email, no upload: it runs in your browser so your file never leaves your device.",
     url: "/tools/pdf-to-word",
     siteName: "AI Text Utility",
     type: "website",
@@ -39,9 +37,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: ["/og-image.png"],
-    title: "PDF to Word Converter Online Free - 100% Private Browser Tool",
-    description:
-      "Convert digital PDFs to editable Word documents (.docx) with 100% client-side privacy.",
+    title: "PDF to Word Converter – Free, No Sign-Up, No Upload",
+    description: "Convert PDF to editable Word (.docx) free. No sign-up, no email, no upload: it runs in your browser so your file never leaves your device.",
   },
 };
 

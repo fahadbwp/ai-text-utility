@@ -48,9 +48,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "character-frequency": {
     slug: "character-frequency",
-    title: "Character Frequency Counter Online – Free Letter & Symbol Analyzer",
+    title: "Character Frequency Counter – Count Letters in Text",
     metaDescription:
-      "Count character frequencies, letter distributions, and occurrence percentages in real-time. 100% private in-browser character frequency analyzer.",
+      "Count how often each letter, number and symbol appears in your text, with percentages. Free, instant, runs in your browser.",
     h1: "Character Frequency Counter Online",
     aboveTheFoldIntro:
       "Count character occurrences, percentages, and letter frequency distributions in real time. Inspect symbol frequency, whitespace, and case differences directly in your browser.",
@@ -646,9 +646,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
 
   "remove-duplicate-lines": {
     slug: "remove-duplicate-lines",
-    title: "Remove Duplicate Lines Online – Dedupe Text Lists Instantly [Free]",
+    title: "Remove Duplicate Lines Online – Free Dedupe Tool",
     metaDescription:
-      "Quickly remove duplicate lines from lists and text documents. Preserve original line order, configure case sensitivity, and copy deduplicated lines in seconds.",
+      "Paste a list and delete repeated lines in one click. Keeps original order, optional case-insensitive match. Free, no upload.",
     h1: "Remove Duplicate Lines Online",
     aboveTheFoldIntro:
       "Clean and deduplicate pasted text lists with a deterministic in-browser algorithm. Retain the first occurrence of each unique row with full control over case and whitespace.",
@@ -671,9 +671,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "strip-html-tags": {
     slug: "strip-html-tags",
-    title: "Strip HTML Tags to Plain Text – Extract Clean Text from Code [Instant]",
+    title: "Strip HTML Tags Online – Remove HTML From Text",
     metaDescription:
-      "Strip HTML tags and convert markup into clean plain text instantly. Extract readable content from email templates and web code with entity decoding in your browser.",
+      "Paste HTML and get clean plain text in one click. Removes tags, scripts and styles in your browser. Free, nothing is uploaded.",
     h1: "Strip HTML Tags to Plain Text",
     aboveTheFoldIntro:
       "Extract readable, clean copy from raw HTML markup in real time. Strip formatting tags, convert block elements to neat line breaks, and decode HTML character entities securely.",
@@ -1006,9 +1006,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "slug-generator": {
     slug: "slug-generator",
-    title: "Slug Generator – Instant URL & SEO Friendly Slug Creator [Free]",
+    title: "Slug Generator – Make SEO-Friendly URL Slugs",
     metaDescription:
-      "Convert article titles and headings into clean, SEO-friendly URL slugs instantly. Customize delimiters, strip special characters, and copy URL-safe slugs with one click.",
+      "Turn any title into a clean URL slug: lowercase, hyphens, no special characters. Free and instant, copy in one click.",
     h1: "Online SEO Slug Generator",
     aboveTheFoldIntro:
       "Transform article titles, product names, and headings into clean, SEO-optimized URL slugs. Automatically strips special characters, accents, and unwanted symbols in real time.",
@@ -1138,9 +1138,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "html-minifier": {
     slug: "html-minifier",
-    title: "HTML & Text Minifier Online – Minify Code & Compress Markup [Free]",
+    title: "HTML Minifier Online – Compress HTML & Remove Comments",
     metaDescription:
-      "Minify HTML code, strip unnecessary whitespace, and remove comment tags in your browser. Fast, free HTML and text compression tool for developers.",
+      "Minify HTML in one click: strip whitespace and comments to cut file size. Free, runs in your browser, nothing is uploaded.",
     h1: "HTML Minifier",
     aboveTheFoldIntro:
       "Remove standard HTML comments and compact attribute gaps. Text whitespace and attribute values stay intact; review comment-dependent templates before using the output.",
@@ -1205,9 +1205,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "unix-timestamp": {
     slug: "unix-timestamp",
-    title: "Unix Timestamp to Date Converter – Epoch to Human DateTime [Free]",
+    title: "Unix Timestamp to Date Converter – Epoch Converter",
     metaDescription:
-      "Convert Unix timestamps to readable human date, UTC time, and local timezone formats. Instant bi-directional epoch converter with millisecond support.",
+      "Convert Unix timestamps (seconds or milliseconds) to readable dates and back. Shows UTC and your local time. Free and instant.",
     h1: "Unix Timestamp Converter",
     aboveTheFoldIntro:
       "Convert Unix epoch timestamps into readable dates and turn dates back into Unix time instantly. Useful for APIs, logs, databases and developer workflows.",
@@ -1238,9 +1238,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
     "ai-professional": {
     slug: "ai-professional",
-    title: "Free AI Professional Tone Converter – Sound Confident & Executive in 1-Click",
+    title: "Make Text Professional – Free AI Tone Rewriter",
     metaDescription:
-      "Convert casual emails, drafts, and messages into authoritative, polished business English instantly. 100% free AI professional tone converter online.",
+      "Paste a casual email or message and get a polished, professional version in seconds. Free, no sign-up, no account needed.",
     h1: "AI Professional Tone Rewriter",
     aboveTheFoldIntro:
       "Transform casual messages, informal notes, or quick thoughts into polished, authoritative executive communication. Paste your message to generate crisp, professional text in seconds.",
@@ -1265,9 +1265,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "word-frequency": {
     slug: "word-frequency",
-    title: "Keyword & Word Frequency Counter Online – Free Text Density Analyzer",
+    title: "Keyword Frequency Counter – Free Word Density Tool",
     metaDescription:
-      "Calculate keyword frequency, word repetition count, and phrase density online. Free in-browser keyword frequency counter to optimize SEO content and eliminate duplicate words.",
+      "Paste text and see which words repeat most, with counts and density %. Free keyword frequency counter that runs in your browser.",
     h1: "Keyword & Word Frequency Counter Online",
     aboveTheFoldIntro:
       "Analyze keyword frequency, word repetition, and density percentages in real time with 100% client-side privacy. Find overused phrases and optimize content effortlessly.",
@@ -1602,9 +1602,9 @@ export const SEO_BLUEPRINT_MAP: Record<string, ToolSeoBlueprint> = {
   },
   "pdf-to-word": {
     slug: "pdf-to-word",
-    title: "PDF to Word Converter Online Free - 100% Private Browser Tool",
+    title: "PDF to Word Converter – Free, No Sign-Up, No Upload",
     metaDescription:
-      "Convert PDF to editable Word (.docx) free in your browser. 100% client-side conversion ensures total privacy — your files are never uploaded to any server.",
+      "Convert PDF to editable Word (.docx) free. No sign-up, no email, no upload: it runs in your browser so your file never leaves your device.",
     h1: "PDF to Word Converter Online Free",
     aboveTheFoldIntro:
       "Convert PDF documents to editable Microsoft Word (.docx) format directly in your web browser with 100% client-side privacy. Zero server uploads.",
