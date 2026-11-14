@@ -115,7 +115,8 @@ export default function PdfToWordPage() {
         <DocumentConverterTool mode="pdf-to-word" />
 
         {/* Educational Content & How It Works */}
-        <div className="space-y-8 pt-6 border-t border-slate-200 dark:border-zinc-800">
+        <div className="space-y-10 pt-6 border-t border-slate-200 dark:border-zinc-800 text-slate-600 dark:text-zinc-300">
+          {/* Section 1: How It Works */}
           <div>
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 mb-4">
               How to Convert PDF to Word Online
@@ -153,6 +154,126 @@ export default function PdfToWordPage() {
             </div>
           </div>
 
+          {/* Section 2: PDF to Word without email or sign-up & Free without trial */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 tracking-tight">
+              PDF to Word without email or sign-up
+            </h2>
+            <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-xs space-y-3 text-xs sm:text-sm leading-relaxed">
+              <p>
+                Most online PDF services force you to enter an email address, wait in an artificial server queue, or create a customer account before letting you download your converted document. We believe converting a file should be as simple as opening a desktop tool.
+              </p>
+              <p>
+                With AI Text Utility, you get genuine <strong>PDF to Word without email or sign-up</strong>. There are no registration forms, no marketing newsletters to opt out of, and no subscription traps. You drop your PDF, your browser converts it, and your editable <code className="font-mono text-xs">.docx</code> file is ready to download immediately. Need to combine multiple documents before converting? Merge them in seconds with our <Link href="/tools/pdf-merger" className="text-blue-600 dark:text-blue-400 font-semibold underline underline-offset-2">PDF Merger</Link>.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 3: Free PDF to Word, no trial */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 tracking-tight">
+              Free PDF to Word, no trial
+            </h2>
+            <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-xs space-y-3 text-xs sm:text-sm leading-relaxed">
+              <p>
+                Many &quot;free&quot; document converters online are actually timed trial versions that watermark your pages, limit you to two conversions per day, or demand credit card details after page two.
+              </p>
+              <p>
+                This tool is completely <strong>Free PDF to Word, no trial</strong>. Because all computations run client-side inside your own web browser utilizing your device&apos;s CPU rather than expensive remote server clusters, we have zero server conversion costs. That allows us to keep this service permanently free, unlimited, and free of hidden subscription gates. Need to strip styling from web text? Use our <Link href="/tools/strip-html-tags" className="text-blue-600 dark:text-blue-400 font-semibold underline underline-offset-2">Strip HTML Tags</Link> utility.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 4: Is it really private? */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 tracking-tight flex items-center gap-2">
+              <ShieldCheck className="text-blue-600 dark:text-blue-400" size={24} />
+              Is it really private?
+            </h2>
+            <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-xs space-y-3 text-xs sm:text-sm leading-relaxed">
+              <p>
+                Yes. When you use conventional converter websites, your confidential PDF (containing financial records, legal contracts, or medical files) is transmitted over the internet to a third-party server, stored in temporary disk storage, and processed by backend software.
+              </p>
+              <p>
+                Our converter uses an entirely different architecture: <strong>100% client-side Web Worker execution</strong>. When you select a PDF, the file is read directly into your browser&apos;s memory as an ArrayBuffer. The <code className="font-mono text-xs">pdfjs-dist</code> library extracts text glyphs locally, and the <code className="font-mono text-xs">docx</code> library packages them into OpenXML Word format in memory. <strong>Your file is never uploaded to our servers, never logged, and never seen by anyone else.</strong> Once you close the tab, the memory is cleared.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 5: Honest What Converts Well and What Doesn't */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100 tracking-tight">
+              What Converts Well and What Doesn&apos;t (Honest Fidelity Guide)
+            </h2>
+            <div className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-xs space-y-4 text-xs sm:text-sm leading-relaxed">
+              <p>
+                To help you decide if this browser converter fits your workflow, here is an honest technical breakdown of what our client-side engine supports and its current limitations:
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                <div className="p-4 rounded-xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/40 dark:bg-emerald-950/20 space-y-2">
+                  <h3 className="font-bold text-emerald-800 dark:text-emerald-300 text-xs flex items-center gap-1.5">
+                    <CheckCircle2 size={15} /> What Converts Exceptionally Well:
+                  </h3>
+                  <ul className="space-y-1.5 text-xs text-slate-600 dark:text-zinc-300 list-disc list-inside">
+                    <li>Digital PDFs with selectable text (contracts, reports, essays).</li>
+                    <li>Paragraph structure, line breaks, and page break separations.</li>
+                    <li>Headings detected via font-size heuristics (&gt;13pt).</li>
+                    <li>Bold weights extracted from font metadata.</li>
+                    <li>Standard single-column and linear document layouts.</li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/40 dark:bg-amber-950/20 space-y-2">
+                  <h3 className="font-bold text-amber-800 dark:text-amber-300 text-xs flex items-center gap-1.5">
+                    <AlertCircle size={15} /> What Doesn&apos;t Convert (Current Limits):
+                  </h3>
+                  <ul className="space-y-1.5 text-xs text-slate-600 dark:text-zinc-300 list-disc list-inside">
+                    <li><strong>Scanned (image-only) PDFs:</strong> Requires server OCR, which we omit to preserve privacy.</li>
+                    <li><strong>Complex magazine multi-column grids:</strong> Text may extract sequentially line-by-line.</li>
+                    <li><strong>Table cell border grids:</strong> Tabular data extracts as aligned text, not native Word table XML.</li>
+                    <li><strong>Embedded vector graphics &amp; photos:</strong> Images are not currently imported into the DOCX.</li>
+                    <li><strong>Custom embedded fonts:</strong> Text is standardized into clean, universally supported Arial font.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p className="text-xs text-slate-500 dark:text-zinc-400">
+                Need to convert Markdown text into formatted HTML documents? Explore our <Link href="/tools/markdown-to-html" className="text-blue-600 dark:text-blue-400 font-semibold underline underline-offset-2">Markdown to HTML Converter</Link>.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 6: Spanish Section (Convertir PDF a Word gratis, sin registro) */}
+          <section lang="es" className="space-y-4 p-6 rounded-2xl bg-slate-50 dark:bg-zinc-900/60 border border-slate-200 dark:border-zinc-800">
+            <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-zinc-100 tracking-tight">
+              Convertir PDF a Word gratis, sin registro
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-300 leading-relaxed">
+              Nuestra herramienta le permite <strong>convertir PDF a Word gratis, sin registro</strong> ni necesidad de proporcionar su correo electrónico. Toda la conversión de documentos digitales a formato editable DOCX se realiza directamente en su navegador web mediante Web Workers locales. Sus archivos confidenciales nunca se transfieren a servidores externos, garantizando una privacidad del 100% y descargas inmediatas.
+            </p>
+
+            <div className="space-y-3 pt-2 border-t border-slate-200/80 dark:border-zinc-800">
+              <div className="space-y-1">
+                <h3 className="text-xs font-bold text-slate-900 dark:text-zinc-100">
+                  ¿Este convertidor de PDF a Word es totalmente gratuito?
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-zinc-400 leading-relaxed">
+                  Sí, es 100% gratuito, sin límites de páginas, sin marcas de agua y sin necesidad de crear una cuenta o suscripción.
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="text-xs font-bold text-slate-900 dark:text-zinc-100">
+                  ¿Mis documentos PDF se suben a algún servidor?
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-zinc-400 leading-relaxed">
+                  No. El proceso de extracción y generación del documento Word se realiza completamente en la memoria de su navegador. Sus datos nunca salen de su dispositivo.
+                </p>
+              </div>
+            </div>
+          </section>
+
           {/* Contextual Links */}
           <div className="p-5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
@@ -160,7 +281,7 @@ export default function PdfToWordPage() {
                 Need to convert Word to PDF instead?
               </h3>
               <p className="text-xs text-slate-500 dark:text-zinc-400">
-                Use our companion browser tool to export DOCX documents to standardized PDF.
+                Use our companion browser tool to export DOCX documents back to standardized PDF format.
               </p>
             </div>
             <Link
