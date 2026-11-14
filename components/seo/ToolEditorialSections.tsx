@@ -28,6 +28,7 @@ import {
   Smartphone,
   Accessibility,
   Wrench,
+  Check,
   HeartHandshake,
   Smile,
   MessageSquare,
@@ -5841,3 +5842,164 @@ export const RemoveExtraSpacesEditorial: React.FC = () => {
   );
 };
 
+
+// ==========================================
+// CHARACTER FREQUENCY EDITORIAL
+// ==========================================
+export const CharacterFrequencyEditorial: React.FC = () => {
+  return (
+    <div className="space-y-12 pt-6 border-t border-slate-200 dark:border-slate-800">
+      {/* Section 1: Output Columns */}
+      <section aria-labelledby="char-freq-columns-heading" className="space-y-4">
+        <div className="flex items-center gap-3">
+          <div className="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-800/60 flex items-center justify-center text-blue-600 dark:text-blue-400 shrink-0">
+            <Layers size={18} />
+          </div>
+          <div>
+            <h2
+              id="char-freq-columns-heading"
+              className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight"
+            >
+              Understanding the Output Columns: Char, Count &amp; Percentage
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              How our letter frequency counter breaks down individual glyph occurrences and percentage shares
+            </p>
+          </div>
+        </div>
+
+        <div className="p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-900/40 shadow-subtle space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            When you paste text into this <strong>letter frequency counter</strong>, the engine parses every character into a deterministic frequency table sorted from most frequent to least frequent. The output presents three distinct metrics:
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
+            <div className="p-4 rounded-xl border border-slate-200/70 dark:border-slate-800/70 bg-slate-50/70 dark:bg-slate-950/40 space-y-1.5">
+              <span className="font-bold text-slate-900 dark:text-white text-xs">1. Char (Glyph / Label)</span>
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                Displays the specific character or readable label for invisible whitespace (<code className="font-mono text-[11px]">[space]</code>, <code className="font-mono text-[11px]">[newline]</code>, <code className="font-mono text-[11px]">[tab]</code>).
+              </p>
+            </div>
+
+            <div className="p-4 rounded-xl border border-slate-200/70 dark:border-slate-800/70 bg-slate-50/70 dark:bg-slate-950/40 space-y-1.5">
+              <span className="font-bold text-slate-900 dark:text-white text-xs">2. Count (Occurrences)</span>
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                The absolute integer count of how many times that exact character appears throughout your document.
+              </p>
+            </div>
+
+            <div className="p-4 rounded-xl border border-slate-200/70 dark:border-slate-800/70 bg-slate-50/70 dark:bg-slate-950/40 space-y-1.5">
+              <span className="font-bold text-slate-900 dark:text-white text-xs">3. Percentage (%)</span>
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                The relative frequency of the character: <code className="font-mono text-[11px]">(count / totalCharacters) * 100</code>, formatted to two decimal places.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 2: Real Worked Example */}
+      <section aria-labelledby="char-freq-example-heading" className="space-y-4">
+        <div className="flex items-center gap-3">
+          <div className="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/60 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
+            <Check size={18} />
+          </div>
+          <div>
+            <h2
+              id="char-freq-example-heading"
+              className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight"
+            >
+              Worked Example: Real Input &amp; Frequency Table
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Demonstrating how the tool counts each letter and symbol in sample text
+            </p>
+          </div>
+        </div>
+
+        <div className="p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-900/40 shadow-subtle space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            Consider the sample input string: <code className="font-mono bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded">&quot;Hello World!&quot;</code> (total length: 12 characters). When you <strong>count each letter</strong>, the tool yields the following exact distribution:
+          </p>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs font-mono border-collapse">
+              <thead>
+                <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+                  <th className="py-2 px-3 text-left">Char</th>
+                  <th className="py-2 px-3 text-right">Count</th>
+                  <th className="py-2 px-3 text-right">Percentage</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800/60">
+                <tr><td className="py-1.5 px-3 font-bold text-blue-600 dark:text-blue-400">l</td><td className="py-1.5 px-3 text-right">3</td><td className="py-1.5 px-3 text-right font-semibold">25.00%</td></tr>
+                <tr><td className="py-1.5 px-3 font-bold text-blue-600 dark:text-blue-400">o</td><td className="py-1.5 px-3 text-right">2</td><td className="py-1.5 px-3 text-right font-semibold">16.67%</td></tr>
+                <tr><td className="py-1.5 px-3 text-slate-500">[space]</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3 text-slate-500">!</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3">d</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3">e</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3">H</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3">r</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+                <tr><td className="py-1.5 px-3">W</td><td className="py-1.5 px-3 text-right">1</td><td className="py-1.5 px-3 text-right">8.33%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-slate-500 dark:text-slate-400">
+            Notice that uppercase <code className="font-mono">H</code> and <code className="font-mono">W</code> are tallied separately when case sensitivity is enabled. For whole-word counts and keyword density analysis, use our <Link href="/tools/word-frequency" className="text-brand-600 dark:text-brand-400 font-semibold underline underline-offset-2">Keyword Frequency Counter</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* Section 3: Uses in Cryptography & Puzzles */}
+      <section aria-labelledby="char-freq-uses-heading" className="space-y-4">
+        <div className="flex items-center gap-3">
+          <div className="w-9 h-9 rounded-xl bg-purple-50 dark:bg-purple-950/50 border border-purple-200 dark:border-purple-800/60 flex items-center justify-center text-purple-600 dark:text-purple-400 shrink-0">
+            <ShieldCheck size={18} />
+          </div>
+          <div>
+            <h2
+              id="char-freq-uses-heading"
+              className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white tracking-tight"
+            >
+              Common Uses: Cryptography, Puzzles &amp; Font Design
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Applications of letter frequency analysis in ciphers, linguistics, and typography
+            </p>
+          </div>
+        </div>
+
+        <div className="p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-900/40 shadow-subtle space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <div className="space-y-3">
+            <div>
+              <h3 className="font-bold text-slate-900 dark:text-white text-xs mb-1">
+                1. Breaking Substitution Ciphers in Classical Cryptography
+              </h3>
+              <p>
+                In English prose, letters appear at highly predictable rates: <strong className="text-slate-900 dark:text-white">E</strong> (~12.7%), <strong className="text-slate-900 dark:text-white">T</strong> (~9.1%), <strong className="text-slate-900 dark:text-white">A</strong> (~8.2%), and <strong className="text-slate-900 dark:text-white">O</strong> (~7.5%). When an enciphered message is created with a monoalphabetic substitution or rotation cipher (like our <Link href="/tools/rot13-cipher" className="text-brand-600 dark:text-brand-400 font-semibold underline underline-offset-2">ROT13 Cipher</Link>), counting letter frequencies immediately reveals candidate shifts and cipher keys.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-bold text-slate-900 dark:text-white text-xs mb-1">
+                2. Solving Word Games, Anagrams &amp; Cryptograms
+              </h3>
+              <p>
+                When creating or solving Scrabble boards, crosswords, Wheel of Fortune puzzles, or anagrams, knowing the exact character inventory and symbol density ensures letter balance and valid tile requirements.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-bold text-slate-900 dark:text-white text-xs mb-1">
+                3. Font Glyph Coverage &amp; Typography Auditing
+              </h3>
+              <p>
+                Type designers and frontend developers use letter frequency analysis on corpus files to verify whether specialized glyphs, diacritics, or punctuation marks actually appear before packaging custom subset fonts. Check overall document length with our <Link href="/tools/word-counter" className="text-brand-600 dark:text-brand-400 font-semibold underline underline-offset-2">Word Counter</Link>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};

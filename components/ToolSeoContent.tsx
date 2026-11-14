@@ -29,6 +29,7 @@ import {
   AiFriendlyEditorial,
   RemoveSpecialCharsEditorial,
   RemoveExtraSpacesEditorial,
+  CharacterFrequencyEditorial,
 } from "@/components/seo/ToolEditorialSections";
 import {
   Check,
@@ -117,6 +118,7 @@ const EDITORIAL_MAP: Record<string, React.FC> = {
   "ai-friendly": AiFriendlyEditorial,
   "remove-special-chars": RemoveSpecialCharsEditorial,
   "remove-extra-spaces": RemoveExtraSpacesEditorial,
+  "character-frequency": CharacterFrequencyEditorial,
 };
 
 export const ToolSeoContent: React.FC<ToolSeoContentProps> = ({ tool }) => {
