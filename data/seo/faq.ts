@@ -2092,7 +2092,7 @@ export const TOOL_SPECIFIC_CONTENT: Record<
   // ==========================================
   "unix-timestamp": {
     howToSteps: [
-      "Enter a numeric Unix timestamp (e.g. 1773000000) or type a human date string (e.g. 2026-09-30T12:00:00Z).",
+      "Enter a numeric Unix timestamp (e.g. 1773000000) or type a human date string (e.g. 2026-03-08T17:20:00Z).",
       "Select your unit preference (Auto-Detect, Seconds, or Milliseconds) and your preferred display timezone.",
       "Review the real-time breakdown displaying UTC, ISO 8601, local time, and relative duration.",
       "Click any dedicated copy button to copy epoch seconds, milliseconds, or the formatted ISO 8601 date to your clipboard.",
@@ -2112,29 +2112,29 @@ export const TOOL_SPECIFIC_CONTENT: Record<
           "A Unix timestamp (also known as epoch time or POSIX time) is the total number of seconds elapsed since 00:00:00 UTC on Thursday, January 1, 1970 (the Unix epoch), excluding leap seconds. It provides an unambiguous, universal integer representation of an exact point in time regardless of geographical location or daylight saving adjustments.",
       },
       {
-        question: "Is Unix time measured in seconds or milliseconds?",
+        question: "How do I convert epoch to date or unix time to datetime?",
         answer:
-          "Standard Unix timestamps in operating systems, databases, and APIs (such as JWT tokens or POSIX systems) are measured in whole seconds (commonly 10 digits for current dates). However, high-precision programming runtimes like JavaScript and Java record epoch timestamps in milliseconds (13 digits). This converter automatically detects whether a numeric input represents seconds or milliseconds based on integer digit count and magnitude (fractional digits are ignored). Auto-detection is a heuristic; select seconds or milliseconds explicitly when the unit is known.",
+          "To convert epoch to date, paste your 10 digit unix timestamp or 13-digit millisecond value into the input field. The converter parses the number and calculates the exact UTC date, ISO 8601 string, and local time without uploading data to any server. You can also inspect JWT expiry timestamps using our [JWT Decoder](/tools/jwt-decoder).",
       },
       {
-        question: "How do I convert a Unix timestamp to a human-readable date?",
+        question: "How do I convert a calendar date to epoch timestamp?",
         answer:
-          "Simply paste or type your numeric timestamp into the input field. The converter parses the number in real time and displays the corresponding UTC time, ISO 8601 string, browser local time, and relative duration (such as '2 hours ago' or 'in 3 days'). You can also use the timezone selector to inspect the exact local time in London, New York, Tokyo, or Karachi.",
+          "Type or paste any calendar date string (such as 2026-03-08 or 2026-03-08T17:20:00Z) into the box. The tool automatically detects non-numeric input and evaluates it into both 10-digit epoch seconds and 13-digit epoch milliseconds. Compare intervals between dates using our [Date Difference Calculator](/tools/date-difference).",
       },
       {
-        question: "How do I convert a calendar date back to a Unix timestamp?",
+        question: "How do I convert linux time to date from the command line?",
         answer:
-          "Type or paste YYYY-MM-DD or an ISO date-time into the input box—such as an ISO 8601 string (`2026-09-30T12:00:00Z`), a standard date (`2026-09-30`), or `2026-09-30T12:00:00`. Dates without an offset use the selected timezone; an explicit Z or offset wins. Invalid calendar dates and ambiguous or nonexistent local times are rejected. The converter automatically switches to date-to-timestamp mode and outputs the equivalent epoch value in both seconds and milliseconds with one-click copy buttons.",
+          "In a Linux or macOS terminal, run date -u -d @TIMESTAMP (replace TIMESTAMP with your 10 digit unix timestamp) to display the date in UTC. To convert a human date to epoch time in Linux, run date +%s for current time or date -d '2026-03-08 17:20:00 UTC' +%s for a specific date.",
+      },
+      {
+        question: "What is the difference between a 10 digit unix timestamp and 13-digit timestamp?",
+        answer:
+          "A 10 digit unix timestamp counts whole seconds elapsed since the 1970 epoch and is used by Linux, PostgreSQL, and REST APIs. A 13-digit timestamp measures milliseconds and is used natively by JavaScript (Date.now()) and Java. Multiply or divide by 1,000 to convert between them.",
       },
       {
         question: "Does a Unix timestamp include timezone information?",
         answer:
           "No. A Unix timestamp is an absolute scalar quantity that measures elapsed time from a fixed reference point (1970-01-01T00:00:00 UTC). It has no concept of timezones, offsets, or daylight saving rules. Timezones are applied purely at the display layer when formatting the timestamp into a human-readable calendar date.",
-      },
-      {
-        question: "Can this tool convert negative or pre-1970 Unix timestamps?",
-        answer:
-          "Yes. Timestamps representing dates before January 1, 1970 are represented as negative numbers (for example, `-315619200` corresponds to January 1, 1960 UTC). This tool supports negative values across the Gregorian calendar range from Year 0000 through 9999.",
       },
       {
         question: "Is my timestamp or date input transmitted to any server?",
@@ -2143,7 +2143,6 @@ export const TOOL_SPECIFIC_CONTENT: Record<
       },
     ],
   },
-
   "date-difference": {
     howToSteps: [
       "Select or type your Start Date and End Date.",
