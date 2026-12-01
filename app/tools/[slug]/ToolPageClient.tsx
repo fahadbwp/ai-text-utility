@@ -19,6 +19,7 @@ import {
   ImageResizerTool,
   PdfMergerTool,
   InvoiceGeneratorTool,
+  DocumentConverterTool,
 } from "@/components/tools";
 
 export const ToolPageClient: React.FC<{ tool: ToolDefinition }> = ({ tool }) => {
@@ -30,6 +31,8 @@ export const ToolPageClient: React.FC<{ tool: ToolDefinition }> = ({ tool }) => 
   if (tool.slug === "image-resizer") return <ImageResizerTool tool={tool} />;
   if (tool.slug === "pdf-merger") return <PdfMergerTool tool={tool} />;
   if (tool.slug === "invoice-generator") return <InvoiceGeneratorTool tool={tool} />;
+  if (tool.slug === "pdf-to-word") return <DocumentConverterTool mode="pdf-to-word" />;
+  if (tool.slug === "word-to-pdf") return <DocumentConverterTool mode="word-to-pdf" />;
   // 1. AI Magic Tools (6 tools)
   if (tool.category === "AI Magic") {
     return <AiTool tool={tool} />;

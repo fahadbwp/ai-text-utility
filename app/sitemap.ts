@@ -57,7 +57,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // Only index verified public tool pages
-  const toolRoutes: MetadataRoute.Sitemap = TOOLS_REGISTRY.map((tool) => ({
+  const toolRoutes: MetadataRoute.Sitemap = TOOLS_REGISTRY
+    .filter((tool) => tool.slug !== "pdf-to-word" && tool.slug !== "word-to-pdf")
+    .map((tool) => ({
     url: `${baseUrl}/tools/${tool.slug}`,
     lastModified: now,
     changeFrequency: "weekly",

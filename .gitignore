@@ -6,7 +6,6 @@ dist/
 .env
 .env.local
 .vercel
-
-.vercel
 .env*
 screenshots/
+public/pdfjs/

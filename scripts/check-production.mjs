@@ -109,7 +109,7 @@ async function inspect(path) {
 }
 try {
  await new Promise((resolve,reject)=>{server.stdout.on('data',d=>{if(d.toString().includes('Ready'))resolve()});server.on('error',reject);server.on('exit',c=>reject(new Error(`server exited ${c}`)));setTimeout(()=>reject(new Error('startup timeout')),15000).unref()});
- for (const path of ['/', '/about', '/contact', '/privacy', '/terms', '/tools/pdf-to-word', '/tools/word-to-pdf']) await inspect(path);
+ for (const path of ['/', '/about', '/contact', '/privacy', '/terms']) await inspect(path);
  for (const path of directoryPaths) await inspect(path);
  for (const tool of TOOLS_REGISTRY) {
   await inspect(`/tools/${tool.slug}`);

@@ -6,8 +6,8 @@ import { TOOLS_REGISTRY, CATEGORIES } from "../data/toolsRegistry.ts";
 import { ToolCard } from "../components/ToolCard.tsx";
 import { getToolTheme, getCategoryTheme, PALETTE } from "../lib/toolThemes.ts";
 
-test("ToolCard - All 59 tools render completely with valid links and accessibility", () => {
-  assert.equal(TOOLS_REGISTRY.length, 59, "Registry contains all 59 utilities");
+test("ToolCard - All 61 tools render completely with valid links and accessibility", () => {
+  assert.equal(TOOLS_REGISTRY.length, 61, "Registry contains all 61 utilities");
 
   for (const tool of TOOLS_REGISTRY) {
     const html = renderToString(React.createElement(ToolCard, { tool }));

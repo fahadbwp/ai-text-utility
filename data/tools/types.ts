@@ -48,6 +48,7 @@ export interface ToolDefinition {
     | "image-resizer"
     | "pdf-merger"
     | "invoice-generator"
+    | "document-converter"
     | "default";
 }
 

@@ -13,3 +13,4 @@ export { ImageConverterTool } from "./ImageConverterTool";
 export { ImageResizerTool } from "./ImageResizerTool";
 export { PdfMergerTool } from "./PdfMergerTool";
 export { InvoiceGeneratorTool } from "./InvoiceGeneratorTool";
+export { DocumentConverterTool } from "./DocumentConverterTool";

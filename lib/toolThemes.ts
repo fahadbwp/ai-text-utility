@@ -219,8 +219,10 @@ export const TOOL_THEMES: Record<string, ColorTheme> = {
   "image-converter": { emoji: "🔄", ...PALETTE.teal },
   "image-resizer": { emoji: "📐", ...PALETTE.sky },
 
-  // === PDF & Documents (1) ===
+  // === PDF & Documents (3) ===
   "pdf-merger": { emoji: "📑", ...PALETTE.blue },
+  "pdf-to-word": { emoji: "📄", ...PALETTE.blue },
+  "word-to-pdf": { emoji: "📝", ...PALETTE.blue },
 
   // === Business Tools (1) ===
   "invoice-generator": { emoji: "🧾", ...PALETTE.orange },

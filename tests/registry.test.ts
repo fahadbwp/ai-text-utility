@@ -55,7 +55,7 @@ test("Tools Registry - Modular Category Consistency", () => {
   assert.equal(DATE_TIME_TOOLS.length, 2);
   assert.equal(AI_TOOLS.length, 7);
   assert.equal(IMAGE_TOOLS.length, 3);
-  assert.equal(PDF_TOOLS.length, 1);
+  assert.equal(PDF_TOOLS.length, 3);
   assert.equal(BUSINESS_TOOLS.length, 1);
 
   const totalSum =
@@ -70,7 +70,7 @@ test("Tools Registry - Modular Category Consistency", () => {
     BUSINESS_TOOLS.length;
 
   assert.equal(TOOLS_REGISTRY.length, totalSum);
-  assert.equal(TOOLS_REGISTRY.length, 59);
+  assert.equal(TOOLS_REGISTRY.length, 61);
 });
 
 test("Tools Registry - Valid Categories", () => {
@@ -263,6 +263,8 @@ test("Tools Registry - Transform Layout Tools Have Wired Execution Cases", () =>
     "image-resizer",
     "invoice-generator",
     "pdf-merger",
+    "pdf-to-word",
+    "word-to-pdf",
   ]);
 
   const routedToTransform = TOOLS_REGISTRY.filter(

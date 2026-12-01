@@ -5976,7 +5976,7 @@ export const CharacterFrequencyEditorial: React.FC = () => {
                 1. Breaking Substitution Ciphers in Classical Cryptography
               </h3>
               <p>
-                In English prose, letters appear at highly predictable rates: <strong className="text-slate-900 dark:text-white">E</strong> (~12.7%), <strong className="text-slate-900 dark:text-white">T</strong> (~9.1%), <strong className="text-slate-900 dark:text-white">A</strong> (~8.2%), and <strong className="text-slate-900 dark:text-white">O</strong> (~7.5%). When an enciphered message is created with a monoalphabetic substitution or rotation cipher (like our <Link href="/tools/rot13-cipher" className="text-brand-600 dark:text-brand-400 font-semibold underline underline-offset-2">ROT13 Cipher</Link>), counting letter frequencies immediately reveals candidate shifts and cipher keys.
+                In English prose, letters appear at highly predictable rates: <strong className="text-slate-900 dark:text-white">E</strong> (~12.7%), <strong className="text-slate-900 dark:text-white">T</strong> (~9.1%), <strong className="text-slate-900 dark:text-white">A</strong> (~8.2%), and <strong className="text-slate-900 dark:text-white">O</strong> (~7.5%). When an enciphered message is created with a monoalphabetic substitution or rotation cipher (like our <Link href="/tools/rot13" className="text-brand-600 dark:text-brand-400 font-semibold underline underline-offset-2">ROT13 Cipher</Link>), counting letter frequencies immediately reveals candidate shifts and cipher keys.
               </p>
             </div>
 

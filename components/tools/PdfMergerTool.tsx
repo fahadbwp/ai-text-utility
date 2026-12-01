@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef } from "react";
+import Link from "next/link";
 import { ToolDefinition } from "@/data/toolsRegistry";
 import { ToolShell } from "@/components/layouts/ToolShell";
 import { PDFDocument } from "pdf-lib";
@@ -237,6 +238,28 @@ export const PdfMergerTool: React.FC<PdfMergerToolProps> = ({ tool }) => {
   return (
     <ToolShell tool={tool}>
       <div className="w-full space-y-6">
+        {/* PDF Suite Navigation Tab Strip */}
+        <div className="flex items-center justify-center p-1 bg-slate-100 dark:bg-zinc-800 rounded-lg border border-slate-200 dark:border-zinc-700 max-w-lg mx-auto">
+          <Link
+            href="/tools/pdf-merger"
+            className="flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all bg-white dark:bg-zinc-900 text-slate-900 dark:text-zinc-100 shadow-xs"
+          >
+            Merge / Split
+          </Link>
+          <Link
+            href="/tools/pdf-to-word"
+            className="flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
+          >
+            PDF to Word
+          </Link>
+          <Link
+            href="/tools/word-to-pdf"
+            className="flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
+          >
+            Word to PDF
+          </Link>
+        </div>
+
         {/* Top Mode Toggle */}
         <div className="p-4 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>

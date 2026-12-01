@@ -8,7 +8,8 @@
         "start": "next start",
         "check:production": "node --experimental-strip-types scripts/check-production.mjs",
         "typecheck": "tsc --noEmit",
-        "test": "node --import tsx --test \"tests/**/*.test.ts\""
+        "test": "node --import tsx --test \"tests/**/*.test.ts\"",
+        "postinstall": "node scripts/copy-pdfjs-assets.mjs"
     },
     "keywords": [
         "text-utility",

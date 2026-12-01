@@ -287,26 +287,32 @@ export const DocumentConverterTool: React.FC<DocumentConverterToolProps> = ({ mo
   return (
     <div className="w-full max-w-4xl mx-auto space-y-6">
       {/* Mode Switcher Nav */}
-      <div className="flex items-center justify-center p-1 bg-slate-100 dark:bg-zinc-800 rounded-lg border border-slate-200 dark:border-zinc-700 max-w-md mx-auto">
+      <div className="flex items-center justify-center p-1 bg-slate-100 dark:bg-zinc-800 rounded-lg border border-slate-200 dark:border-zinc-700 max-w-lg mx-auto">
+        <Link
+          href="/tools/pdf-merger"
+          className="flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
+        >
+          Merge / Split
+        </Link>
         <Link
           href="/tools/pdf-to-word"
-          className={`flex-1 py-1.5 px-4 text-center rounded-md text-xs font-semibold transition-all ${
+          className={`flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all ${
             isPdfToWord
               ? "bg-white dark:bg-zinc-900 text-slate-900 dark:text-zinc-100 shadow-xs"
               : "text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
           }`}
         >
-          PDF to Word (.docx)
+          PDF to Word
         </Link>
         <Link
           href="/tools/word-to-pdf"
-          className={`flex-1 py-1.5 px-4 text-center rounded-md text-xs font-semibold transition-all ${
+          className={`flex-1 py-1.5 px-3 text-center rounded-md text-xs font-semibold transition-all ${
             !isPdfToWord
               ? "bg-white dark:bg-zinc-900 text-slate-900 dark:text-zinc-100 shadow-xs"
               : "text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-zinc-200"
           }`}
         >
-          Word (.docx) to PDF
+          Word to PDF
         </Link>
       </div>
 

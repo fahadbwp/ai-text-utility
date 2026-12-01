@@ -262,5 +262,6 @@ export const TRANSFORM_TOOLS: ToolDefinition[] = [
     supportsLiveMode: true,
     requiresAI: false,
     sampleInput: "The secret passphrase is Antigravity!",
+    aliases: ["rot13-cipher"],
   },
 ];
