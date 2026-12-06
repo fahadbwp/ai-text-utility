@@ -64,11 +64,15 @@ async function normalizeDocxArrayBuffer(input: ArrayBuffer | Uint8Array): Promis
  */
 async function parseDocxStructure(input: ArrayBuffer | Uint8Array) {
   const normalizedBuffer = await normalizeDocxArrayBuffer(input);
-  const mammoth = await import("mammoth");
-  const options =
-    typeof Buffer !== "undefined"
-      ? { buffer: Buffer.isBuffer(normalizedBuffer) ? normalizedBuffer : Buffer.from(normalizedBuffer) }
-      : { arrayBuffer: normalizedBuffer };
+  const isBrowser = typeof window !== "undefined";
+  const mammothModule = isBrowser
+    ? // @ts-expect-error mammoth browser bundle has no type declarations
+      await import("mammoth/mammoth.browser.min.js")
+    : await import("mammoth");
+  const mammoth = (mammothModule as { default?: typeof mammothModule }).default || mammothModule;
+  const options = isBrowser
+    ? { arrayBuffer: normalizedBuffer }
+    : { buffer: Buffer.isBuffer(normalizedBuffer) ? normalizedBuffer : Buffer.from(normalizedBuffer) };
 
   // Map real Word page breaks <w:br w:type="page"/> directly to <hr class="page-break" />
   const styleMap = ["br[type='page'] => hr.page-break:fresh"];
