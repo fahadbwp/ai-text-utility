@@ -65,10 +65,10 @@ async function normalizeDocxArrayBuffer(input: ArrayBuffer | Uint8Array): Promis
 async function parseDocxStructure(input: ArrayBuffer | Uint8Array) {
   const normalizedBuffer = await normalizeDocxArrayBuffer(input);
   const mammoth = await import("mammoth");
-  const isBufferEnv = typeof Buffer !== "undefined";
-  const options = isBufferEnv
-    ? { buffer: Buffer.isBuffer(normalizedBuffer) ? normalizedBuffer : Buffer.from(normalizedBuffer) }
-    : { arrayBuffer: normalizedBuffer };
+  const options =
+    typeof Buffer !== "undefined"
+      ? { buffer: Buffer.isBuffer(normalizedBuffer) ? normalizedBuffer : Buffer.from(normalizedBuffer) }
+      : { arrayBuffer: normalizedBuffer };
 
   // Map real Word page breaks <w:br w:type="page"/> directly to <hr class="page-break" />
   const styleMap = ["br[type='page'] => hr.page-break:fresh"];
